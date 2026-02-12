@@ -1,0 +1,21 @@
+.navbar {
+    position: fixed;
+  top: 0;
+  background-color: #242424;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 9px 5px 20px 11px rgba(254, 254, 254, 0.27);
+}
+
+.navbar a {
+  color: #646cff;
+  text-decoration: none;
+  transition: color 0.25s;
+}
+
+.navbar a:hover {
+  color: #c7c9e7;
+}
